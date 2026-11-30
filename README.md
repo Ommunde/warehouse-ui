@@ -4,10 +4,12 @@ Web app for a small shuttle warehouse (5×5 grid, A1 = transfer point). Technici
 
 | | |
 | --- | --- |
-| UI repository (this one) | `<UI_REPO_URL>` |
-| API repository | `<API_REPO_URL>` (its README has the backend setup) |
-| Hosted UI | `<HOSTED_UI_URL>` (login page: `<HOSTED_UI_URL>/login`) |
-| Hosted API | `<HOSTED_API_URL>` (`/health/` for status) |
+| UI repository (this one) | `https://github.com/Ommunde/warehouse-ui` |
+| API repository | `https://github.com/Ommunde/warehouse-api` (its README has the backend setup) |
+| Hosted UI | `https://warehouse-ui-khaki.vercel.app/`|
+(login page: `https://warehouse-ui-khaki.vercel.app/login`) |
+| Hosted API | `https://warehouse-api-jmii.onrender.com` |
+(`https://warehouse-api-jmii.onrender.com/health/` for status) |
 
 Documents: [DESIGN.md](DESIGN.md) (decisions, data model, history definition) and [AI_USAGE.md](AI_USAGE.md).
 

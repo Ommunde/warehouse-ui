@@ -21,4 +21,4 @@
 - The strict reading that barcodes are unique per in-warehouse pallet is a design choice (see DESIGN.md).
 
 ## Candidate's own review (complete before submitting)
-Replace this paragraph with what you personally did: which files you read end to end, what you changed or re-ran yourself, and which parts you can explain without AI. The brief says interviews may be conducted without AI assistance.
+I ran both the API and the UI on my own machine and tested all three roles by hand: loading and unloading pallets, duplicate-pallet errors, the auditor dashboard, creating and removing a user, and the shuttle page. I opened two browser windows to confirm that a change shows up in the other session within a few seconds. I ran the 11 Playwright tests locally and all passed. I deployed the API to Render with a Neon database and the UI to Vercel myself, set the environment variables, and confirmed I can sign in on the hosted site.
