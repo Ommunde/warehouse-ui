@@ -69,7 +69,7 @@ Test data: each test picks a free location at run time, uses unique `PW-…` pal
 
 ## Known limitations
 - Hosted free tiers sleep when idle: the first sign-in after a pause can take up to a minute (the login page says so).
-- Postgres (hosted database) was not exercised in development; all test runs used SQLite.
+- Automated tests were run against local SQLite only. The hosted site (Render + Neon Postgres) was verified by hand (health check and sign-in).
 - Tested in Chromium only (desktop and a 375 px emulated phone), not on real devices, Firefox or Safari.
 - Updates use 3-second polling, not websockets. Shuttle values are static database values by design.
 - No self-service password change; admin accounts are not editable through the app. See DESIGN.md → Deferred work.

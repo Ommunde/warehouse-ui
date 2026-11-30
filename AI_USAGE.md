@@ -1,5 +1,5 @@
 # AI usage
-//todo
+
 ## Tools and what they did
 - **Claude (Anthropic), in a chat session**, was used to plan the architecture, write the Django API, React UI, Playwright tests and these documents from the assessment brief, and to run and debug them in a sandbox with Python 3.12 and Node 22.
 - No other AI tools were used for the code in this submission.
@@ -16,9 +16,9 @@
 4. The login rate limit started at 30/min and two quick suite runs could exceed it; it was raised to 60/min and made configurable.
 
 ## Remaining uncertainty
-- Never run against Postgres or on a hosted provider; only SQLite was exercised.
+- The hosted deployment (Render + Neon Postgres + Vercel) was set up and checked by hand (health endpoint and sign-in), but the automated Playwright suite and the Django tests were only run against local SQLite, not against the hosted site.
 - Chromium only; no real mobile device, Firefox or Safari.
 - The strict reading that barcodes are unique per in-warehouse pallet is a design choice (see DESIGN.md).
 
-## Candidate's own review (complete before submitting)
+## Candidate's own review
 I ran both the API and the UI on my own machine and tested all three roles by hand: loading and unloading pallets, duplicate-pallet errors, the auditor dashboard, creating and removing a user, and the shuttle page. I opened two browser windows to confirm that a change shows up in the other session within a few seconds. I ran the 11 Playwright tests locally and all passed. I deployed the API to Render with a Neon database and the UI to Vercel myself, set the environment variables, and confirmed I can sign in on the hosted site.
